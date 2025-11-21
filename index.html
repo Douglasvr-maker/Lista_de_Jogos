@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Lista de Jogos</title>
+</head>
+<body>
+ <header>
+         <h1>Pronto para a sua Próxima Missão?</h1>
+    <div class="search-container">
+            <input type="text" id="busca-input" placeholder="Buscar por nome, descrição...">
+            <button id="botao-busca" onclick="iniciarBusca()">Buscar</button>
+            <button id="botao-limpar" onclick="limparBusca()">Limpar</button>
+            <select id="plataforma-select">
+                <option value="">Tipos de Plataformas</option>
+                <option value="PC">PC</option>
+                <option value="Console">Console</option>
+                <option value="Mobile">Mobile</option>
+            </select>
+    </div>
+ </header>
+
+ <main>
+    <div id="loader"></div>
+    <div id="welcome-message">
+        <h2>Desbloqueie Novos Mundos</h2>
+        <p>Use a busca para encontrar a sua próxima aventura.</p>
+    </div>
+    <div id="platform-icons">
+        <img src="https://media.tenor.com/FbTWLMuy8dgAAAAm/lcv-80s-computer.webp" alt="PC" title="PC">
+        <img src="https://media.tenor.com/Q0anovSbMjoAAAAm/fullcircle-skate.webp" alt="Console" title="Consoles">
+        <img src="https://media.tenor.com/yY_4NHukIq4AAAAm/iphone-spinning.webp" alt="Mobile" title="Mobile">
+    </div>
+     <section id="cards-container" class="card-container">
+         Os cards dos jogos serão inseridos aqui pelo script.js
+     </section>
+ </main>
+
+ <footer class="footer">
+    <div class="footer-location">Brasil</div>
+    <ul class="footer-links">
+        <li><a href="https://www.google.com/" target="_blank">Google</a></li>
+        <li><a href="https://www.google.com/services/" target="_blank">Publicidade</a></li>
+        <li><a href="https://about.google/" target="_blank">Negócios</a></li>
+    </ul>
+ </footer>
+ <script src="script.js"></script>
+</body>
+</html>
